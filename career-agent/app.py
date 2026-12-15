@@ -207,11 +207,13 @@ def load_portfolio_data(data_path):
 def load_bio_content():
     """Return bio page content as a document."""
     bio = """Bio Page Content:
-Cam Dresie is a Group Product Manager at Ontra for the flagship product, Contract Automation. He champions innovation through agentic AI solutions — building systems where LLMs autonomously orchestrate complex, multi-step legal workflows — and robust product management. He believes great products come from high-trust teams with clear outcomes and room to create.
+Cam Dresie is Investment Funds Innovation Counsel at Paul Weiss (Paul, Weiss, Rifkind, Wharton & Garrison). He brings a product manager's mindset to legal innovation: building AI-enabled solutions that turn complex problems into shipped, impactful tools for the lawyers and clients the firm serves. He believes great products — legal or otherwise — come from high-trust teams with clear outcomes and room to create. Before Paul Weiss, he spent five years in product leadership at Ontra, most recently as Group Product Manager and interim General Manager of its flagship legal-AI product.
 
-He invests in people: candid feedback, visible expectations, and career coaching are baked into operating rhythms. The result is a culture that experiments, has freedom to fail, learns quickly, and consistently delivers business impact. Known for his inspiring leadership style and clear communication, he ensures products exceed customer expectations through strategic product vision and execution.
+He invests in people: candid feedback, visible expectations, and coaching are baked into how he works. The result is a culture that experiments, has freedom to fail, learns quickly, and consistently delivers impact. Known for his collaborative leadership style and clear communication, he helps translate ambitious legal and business goals into practical solutions that exceed expectations.
 
-His technical acumen and background in business and legal domains allow him to adeptly navigate complex challenges, giving him a unique edge in crafting product strategy. He actively builds with agentic AI frameworks like LangChain, LangGraph, and Claude Agents, bridging PM strategy and hands-on AI engineering in a way few product leaders can.
+His technical acumen, paired with a background spanning law and product, lets him navigate complex challenges with a unique edge in shaping strategy. He stays hands-on with agentic AI — designing RAG architectures and multi-step, tool-using workflows where LLMs autonomously reason, plan, and execute — bridging product strategy and engineering in a way few legal innovators can.
+
+With deep experience supporting private fund sponsors and their counsel, he focuses on the workflows that matter most to funds practitioners, from fund formation and side letter negotiation to portfolio company management and LP relations.
 
 Outside the office, Cam is an avid hiker, runner, and reader, with a particular fondness for Walter Isaacson's biography of Leonardo Da Vinci. He also loves spending time with his husband, attending concerts, and spending quality time with their family Labradoodle, Koda.
 
@@ -251,8 +253,14 @@ def load_timeline_content():
     """Return career timeline content as a document."""
     timeline = """Professional Timeline:
 
-2025 - Present: Group Product Manager at Ontra
-Leading product strategy and execution for Ontra's flagship division, overseeing a portfolio of AI-powered legal automation products. Managing and developing a team of Product Managers while driving cross-functional alignment across engineering, design, and business stakeholders. Responsible for strategic roadmapping, resource allocation, and delivering measurable business outcomes across multiple product lines.
+2026 - Present: Investment Funds Innovation Counsel at Paul, Weiss, Rifkind, Wharton & Garrison
+Promoted in his first year into a counsel role within the Investment Funds practice. Owns product strategy and delivery of the group's AI-native fund formation operating system, its highest-priority client-value initiative — unifying matter management, document intelligence, the funds database, and connected workflows. Leads the platform cross-functionally across Funds partners, K&I, Information Systems, and data teams, from partner-validated prototype through phased rollout.
+
+2026: Senior Knowledge & Innovation Attorney at Paul, Weiss, Rifkind, Wharton & Garrison
+Led AI and technology strategy for Paul Weiss's Investment Funds practice within the firm's Knowledge & Innovation Department. Partnered with fund formation partners and the K&I team to diagnose workflow inefficiencies, evaluate AI and legal-tech vendors, and build in-house solutions — leveraging Microsoft Copilot Studio, RAG architectures, and agentic workflows — that improved speed, quality, and client service across private equity fund formation.
+
+2025 - 2026: Group Product Manager & Interim General Manager at Ontra
+Led strategy, roadmap, and execution for Ontra's flagship product, managing multiple PMs and squads building AI-first workflows for lawyers, investment banks, and private equity professionals through a period of rapid growth. Served as interim General Manager for eight months, owning org design, the OKR process, and go-to-market alignment across the product line.
 
 2025: Staff Product Manager at Ontra
 Led the global team for Contract Automation, Ontra's flagship product. Championed innovation through cutting-edge AI features and robust product management for the legal industry. Provided strategic product vision and execution while leading cross-functional teams.
