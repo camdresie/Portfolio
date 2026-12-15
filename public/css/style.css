@@ -1000,11 +1000,14 @@ a:not(.button):not(.portfolio-index .cell a):hover::after {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  min-width: 0;
 }
 
 .title-bar-left {
   display: flex;
   align-items: center;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .title-bar-left button.menu-icon {
@@ -2233,7 +2236,7 @@ a:not(.button):not(.portfolio-index .cell a):hover::after {
   }
   
   .skill-tag {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     padding: 5px 10px;
   }
 }
@@ -2688,7 +2691,7 @@ a:not(.button):not(.portfolio-index .cell a):hover::after {
   }
   
   .section-title {
-    font-size: 0.8rem;
+    font-size: 0.9rem;
   }
   
   .quick-link {

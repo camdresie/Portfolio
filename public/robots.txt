@@ -30,4 +30,4 @@ Allow: /sitemap.xml
 Allow: /static/images/profile_picture.jpg
 
 # Website: https://camdresie.com
-# Description: Cam Dresie - Group Product Manager specializing in AI & Legal Tech
+# Description: Cam Dresie - Investment Funds Innovation Counsel specializing in AI & Legal Tech

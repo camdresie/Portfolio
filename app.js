@@ -260,8 +260,8 @@ app.use(express.static('public'));
 
 app.get('/', (req, res) => {
     res.render('bio', {
-        pageTitle: "Cam Dresie - Knowledge & Innovation Attorney | AI & Legal Tech Leader",
-        pageDescription: "Learn about Cam Dresie's background and personal story. Senior Knowledge & Innovation Attorney at Paul Weiss, with deep expertise in AI-powered legal technology, product leadership, and software engineering."
+        pageTitle: "Cam Dresie - Investment Funds Innovation Counsel | AI & Legal Tech Leader",
+        pageDescription: "Learn about Cam Dresie's background and personal story. Investment Funds Innovation Counsel at Paul Weiss, with deep expertise in AI-powered legal technology, product leadership, and software engineering."
     });
 })
 
@@ -283,7 +283,7 @@ app.get('/projects', (req, res) => {
 app.get('/timeline', (req, res) => {
     res.render('timeline', {
         pageTitle: "Professional Timeline - Cam Dresie | Career Journey",
-        pageDescription: "Explore Cam Dresie's professional timeline across law, product, and AI. From a J.D. at Washington University through product leadership at Ontra to Senior Knowledge & Innovation Attorney at Paul Weiss."
+        pageDescription: "Explore Cam Dresie's professional timeline across law, product, and AI. From a J.D. at Washington University through product leadership at Ontra to Investment Funds Innovation Counsel at Paul Weiss."
     });
 })
 
