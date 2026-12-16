@@ -29,7 +29,7 @@ On Windows, save the JSON to a file instead and run `node scripts/import-reels.j
 The command prints what it found and writes `data/desert-horology.json`:
 
 - `featured` becomes every reel, most watched first, each labelled with its view count. The page shows nine and reveals the rest in batches behind a "Show more" button. Add `--top 12` to cap the list instead.
-- `series.episodes` becomes every reel whose caption contains the series phrase ("Quartz Crisis" by default, `--series "..."` to change it), ordered by the "Part N" in the caption.
+- `series.episodes` becomes every reel whose caption contains the series phrase (`series.match` in the data file, currently "Longitude Clocks"; `--series "..."` to change it), ordered by the "Part N" in the caption.
 - `--dry-run` shows the result without writing.
 - Entries in the JSON marked `"pinned": true` always stay on the page, after the ranked ones, labelled "Cam's pick" when they have no view count (`--pin-label` changes the label). Add `"title"` or `"topic"` to an entry to override what the caption gives.
 - Entries in the data file marked `"pinned": true`, in `featured` or in `series.episodes`, are kept on every re-import even if the new JSON does not mention them. That is how to add a series episode by hand when its caption lacks a part number.
